@@ -46,3 +46,8 @@ La ISO base debe medir **4 372 922 368 bytes**. Si la comprobación falla, revis
 </details>
 
 Si encuentras un error, indica la edición, la versión de PCSX2, la ruta, el capítulo y el verso. Una captura del problema ayuda a localizarlo. Evita adjuntar la ISO o archivos del juego.
+
+DRAKENGARD 2 EN ESPAÑOL LATINO
+----------------------------------------
+### 🐾 ¿Ya descargaste el parche? Reclama tu premio
+Entra a [la guía de Nekochochas](https://nekochochas-c8976.web.app/?premio=d2) y recibe el logro **Paquete recibido** con el fondo **El taller** para tu perfil. Con los tres proyectos ganas el fondo animado **Caja sorpresa**. También hay guías de armas, finales e historias de NieR y Drakengard.
